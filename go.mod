@@ -1,13 +1,13 @@
-module github.com/zhgqiang/gojs
+module github.com/felix-186/gojs
 
 go 1.24.0
 
 require (
 	github.com/dop251/goja v0.0.0-20260305124333-6a7976c22267
 	github.com/dop251/goja_nodejs v0.0.0-20260212111938-1f56ff5bcf14
+	github.com/felix-186/errors v0.1.1
+	github.com/felix-186/logger v0.1.3
 	github.com/patrickmn/go-cache v2.1.0+incompatible
-	github.com/zhgqiang/errors v0.1.0
-	github.com/zhgqiang/logger v0.1.2
 )
 
 require (

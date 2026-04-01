@@ -10,8 +10,8 @@ import (
 	"testing"
 
 	"github.com/dop251/goja"
-	"github.com/zhgqiang/errors"
-	"github.com/zhgqiang/gojs/log"
+	"github.com/felix-186/errors"
+	"github.com/felix-186/gojs/log"
 )
 
 // =============================================================================

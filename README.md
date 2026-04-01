@@ -1,7 +1,7 @@
 # gojs
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/zhgqiang/gojs.svg)](https://pkg.go.dev/github.com/zhgqiang/gojs)
-[![Go Report Card](https://goreportcard.com/badge/github.com/zhgqiang/gojs)](https://goreportcard.com/report/github.com/zhgqiang/gojs)
+[![Go Reference](https://pkg.go.dev/badge/github.com/felix-186/gojs.svg)](https://pkg.go.dev/github.com/felix-186/gojs)
+[![Go Report Card](https://goreportcard.com/badge/github.com/felix-186/gojs)](https://goreportcard.com/report/github.com/felix-186/gojs)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Go Version](https://img.shields.io/badge/Go-1.21+-00ADD8?logo=go)](https://golang.org/dl/)
 
@@ -29,7 +29,7 @@ A high-performance JavaScript runtime library based on [goja](https://github.com
 ## Installation
 
 ```bash
-go get github.com/zhgqiang/gojs
+go get github.com/felix-186/gojs
 ```
 
 ## Quick Start
@@ -41,7 +41,7 @@ package main
 
 import (
     "fmt"
-    "github.com/zhgqiang/gojs"
+    "github.com/felix-186/gojs"
 )
 
 func main() {
@@ -292,7 +292,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 安装
 
 ```bash
-go get github.com/zhgqiang/gojs
+go get github.com/felix-186/gojs
 ```
 
 ## 快速开始
@@ -304,7 +304,7 @@ package main
 
 import (
     "fmt"
-    "github.com/zhgqiang/gojs"
+    "github.com/felix-186/gojs"
 )
 
 func main() {

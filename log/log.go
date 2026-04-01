@@ -2,9 +2,10 @@ package log
 
 import (
 	"context"
+
 	"github.com/dop251/goja"
 
-	"github.com/zhgqiang/logger"
+	"github.com/felix-186/logger"
 )
 
 const Key = "logger"

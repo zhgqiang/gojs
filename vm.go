@@ -6,14 +6,14 @@ import (
 	"sync"
 	"time"
 
-	"github.com/zhgqiang/errors"
-	"github.com/zhgqiang/gojs/api"
-	log2 "github.com/zhgqiang/gojs/log"
+	"github.com/felix-186/errors"
+	"github.com/felix-186/gojs/api"
+	log2 "github.com/felix-186/gojs/log"
+	"github.com/patrickmn/go-cache"
 
 	"github.com/dop251/goja"
 	"github.com/dop251/goja_nodejs/console"
 	"github.com/dop251/goja_nodejs/require"
-	"github.com/patrickmn/go-cache"
 )
 
 var localCache = cache.New(5*time.Minute, 10*time.Minute)
